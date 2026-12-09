@@ -10,30 +10,34 @@ Portfolio personal de Carlos Valls Mulet, estudiante de Desarrollo de Aplicacion
 
 [Ver portfolio online](https://carvalmul.github.io/Portfolio/)
 
-## 3. Captura de pantalla
+## 3. Proyectos destacados
+
+- **[Debio](https://debio.vercel.app/):** aplicación personal para organizar deudas y gastos compartidos entre amigos.
+- **[Trazo!](https://trazo-omega-teal.vercel.app/):** juego multijugador de dibujo con reconocimiento mediante CLIP, WebSocket y Spring Boot.
+
+## 4. Captura de pantalla
 
 ![Captura del portfolio](docs/portada.png)
 
-## 4. Arquitectura y tecnologías
+## 5. Arquitectura y tecnologías
 
 El proyecto está desarrollado utilizando las siguientes tecnologías y herramientas:
 
 - **HTML5:** estructura y contenido de la página.
 - **CSS3:** diseño visual y estilos.
-- **JavaScript:** funcionalidades interactivas, si están implementadas.
 - **Git y GitHub:** control de versiones y gestión del código.
 - **GitHub Actions:** automatización de las comprobaciones de calidad.
 - **Prettier:** comprobación del formato del código.
 - **HTML-Validate:** validación del marcado HTML.
 - **Lychee:** comprobación de los enlaces.
 
-## 5. Procedimiento de despliegue
+## 6. Procedimiento de despliegue
 
 El código se gestiona mediante Git y GitHub, utilizando ramas y pull requests para incorporar los cambios a la rama principal `main`.
 
 Las pull requests permiten revisar las modificaciones y comprobar que superan las validaciones automáticas antes de fusionarlas. El despliegue de la web se realiza mediante el sistema configurado en el repositorio.
 
-## 6. Validaciones del pipeline
+## 7. Validaciones del pipeline
 
 El proyecto cuenta con cuatro comprobaciones automatizadas mediante GitHub Actions:
 
